@@ -433,11 +433,12 @@ table{width:100%;border-collapse:collapse}
 
 /* ===== 症例 ===== */
 .cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.cases-2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .case{display:grid;align-content:start;gap:16px;padding:16px}
 .case .ba{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .case figure{display:grid;gap:6px;margin:0}
 .case .blank.box,.case figure img{aspect-ratio:4/3;width:100%;border-radius:10px}
-.case figure img{display:block;object-fit:cover}
+.case figure img{display:block;height:auto;object-fit:cover}
 .case .blank.box{font-size:12px}
 .case .blank.box svg{width:28px;height:28px}
 .case figcaption{font-size:13px;color:var(--soft);text-align:center;letter-spacing:.12em}
