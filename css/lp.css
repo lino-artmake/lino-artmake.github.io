@@ -118,19 +118,20 @@ figcaption{margin-top:10px;font-size:13px;color:var(--soft);text-align:right}
 .tech .ill{margin:4px 0 14px}
 .tag{display:inline-block;margin-left:8px;padding:0 10px;border-radius:999px;background:var(--pale);color:var(--accent-t);font:600 13px/1.9 "Zen Kaku Gothic New",sans-serif;vertical-align:3px}
 .tech p,.types p{margin-top:8px;font-size:15px;line-height:1.75;color:var(--soft)}
-.types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;padding-top:36px;border-top:1px solid var(--line)}
+.types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px;padding-top:36px;border-top:1px solid var(--line)}
 .types>.subhd{grid-column:1/-1;margin-bottom:0}
 .types li{text-align:center}
 .types .ill{max-width:280px;margin:0 auto 6px}
+.shape-img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;margin-bottom:14px}
 .design-note{margin-top:22px;text-align:center}
 
 /* アートメイクの良さ */
 .reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .reasons li{position:relative;padding:0 0 26px;overflow:hidden}
-.reasons .pic{display:grid;place-items:center;aspect-ratio:16/10;padding:22px 28px 36px;background:var(--pale);border-bottom:1px solid var(--line)}
+.reasons .pic{display:grid;place-items:center;aspect-ratio:2/1;background:var(--pale);border-bottom:1px solid var(--line)}
 .reasons .pic svg{display:block;width:100%;max-width:250px;height:auto;overflow:visible}
-.reasons .pic .ill{max-width:none}
-.reasons .num{display:block;margin:-30px 0 0 20px;position:relative;font:600 56px/1 "Cormorant Garamond",serif;color:var(--accent);letter-spacing:.02em}
+.reasons .pic img{display:block;width:100%;height:auto}
+.reasons .num{display:block;margin:14px 0 0 20px;position:relative;font:600 56px/1 "Cormorant Garamond",serif;color:var(--accent);letter-spacing:.02em}
 .reasons .body{padding:6px 24px 0}
 .reasons h3{font-size:clamp(20px,1.8vw,24px)}
 .reasons .tag{margin:0 0 0 2px}
@@ -310,7 +311,7 @@ table{width:100%;border-collapse:collapse}
   .tech .ill{margin:0;grid-row:span 2}
   .tech p{margin-top:0}
   .reasons li{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);padding:0}
-  .reasons .pic{grid-row:span 2;aspect-ratio:auto;min-height:100%;padding:22px;border-bottom:0;border-right:1px solid var(--line)}
+  .reasons .pic{grid-row:span 2;aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}
   .reasons .num{margin:18px 0 0 22px;font-size:44px}
   .reasons .body{padding:4px 22px 22px}
   .rules{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -338,6 +339,7 @@ table{width:100%;border-collapse:collapse}
   .types{grid-template-columns:1fr;gap:22px}
   .types li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center;text-align:left}
   .types .ill{margin:0}
+  .shape-img{margin:0}
   .types li.subhd{display:flex;text-align:left}
   .price{min-width:0}
   .price th,.price td{padding:12px 6px}
@@ -348,7 +350,7 @@ table{width:100%;border-collapse:collapse}
   .price thead small{font-size:11px}
   .reserve h2{font-size:clamp(22px,6.4vw,28px)}
   .reasons li{grid-template-columns:1fr}
-  .reasons .pic{grid-row:auto;aspect-ratio:16/8;min-height:0;padding:18px 24px 30px;border-right:0;border-bottom:1px solid var(--line)}
+  .reasons .pic{grid-row:auto;aspect-ratio:2/1;min-height:0;border-right:0;border-bottom:1px solid var(--line)}
   .reasons .pic svg{max-width:210px}
   .stats li{width:auto;flex:1;padding:16px 8px}
   .stats li>span{font-size:13px}
@@ -434,6 +436,7 @@ table{width:100%;border-collapse:collapse}
 /* ===== 症例 ===== */
 .cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
 .cases-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cases-1{grid-template-columns:minmax(0,1fr);max-width:560px;margin-inline:auto}
 .case{display:grid;align-content:start;gap:16px;padding:16px}
 .case .ba{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .case figure{display:grid;gap:6px;margin:0}
@@ -445,6 +448,10 @@ table{width:100%;border-collapse:collapse}
 .case dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:0;font-size:14px;align-items:center}
 .case dt{color:var(--soft)}
 .case dd{margin:0}
+.case dl.trio{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding-top:14px;border-top:1px solid var(--line);text-align:center}
+.case .trio div+div{border-left:1px solid var(--line)}
+.case .trio dt{font-size:13px;white-space:nowrap}
+.case .trio dd{margin-top:2px;font-size:16px;font-weight:700}
 .case-note{display:grid;gap:6px;max-width:52em;margin:24px auto 0}
 .case-note a{color:var(--accent)}
 @media(max-width:900px){.cases{grid-template-columns:1fr;max-width:520px;margin-inline:auto}}
